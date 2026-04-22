@@ -1,0 +1,121 @@
+{
+    "banner": {
+        "title": "Our Expertise",
+        "subtitle": "Precision healthcare services tailored to your recovery"
+    },
+    "header": {
+        "badge": "Nexus Services",
+        "title": "Clinical Pricing",
+        "subtitle": "Transparent fee-for-service model. Quality care without the lengthy wait times."
+    },
+    "services": [
+        {
+            "icon": "stethoscope",
+            "number": "01",
+            "title": "Immediate Care",
+            "description": "Comprehensive evaluation and treatment for acute illnesses, from respiratory infections to minor trauma. We focus on getting you stable and improving quickly.",
+            "price": "$85",
+            "duration": "20 min",
+            "ctaText": "Book Now",
+            "ctaHref": "#",
+            "prep": [
+                "Bring a government-issued ID",
+                "List of current medications",
+                "Wear comfortable clothing if injury-related"
+            ]
+        },
+        {
+            "icon": "microscope",
+            "number": "02",
+            "title": "Laboratory Insights",
+            "description": "Advanced diagnostic testing and bloodwork interpretation. We look beyond basic numbers to understand your cellular health and performance.",
+            "price": "$60+",
+            "duration": "15 min",
+            "ctaText": "View Panel",
+            "ctaHref": "contact.html",
+            "prep": [
+                "Fast for 10-12 hours for bloodwork",
+                "Hydrate well with water only",
+                "Avoid strenuous exercise 24h prior"
+            ]
+        },
+        {
+            "icon": "pill",
+            "number": "03",
+            "title": "Medication Mastery",
+            "description": "Strategic prescription management and renewals. We ensure your medications are aligned with your wellness goals and metabolic profile.",
+            "price": "$45",
+            "duration": "15-30 min",
+            "ctaText": "Renew Now",
+            "ctaHref": "#",
+            "prep": [
+                "Bring all current medication bottles",
+                "Last 3 months of pharmacy records",
+                "List of allergies"
+            ]
+        },
+        {
+            "icon": "brain",
+            "number": "04",
+            "title": "Cognitive Wellness",
+            "description": "Acute support for stress management and neuro-performance. Fictional wellness plans designed to optimize your mental clarity and emotional resilience.",
+            "price": "$175",
+            "duration": "60 min",
+            "ctaText": "Schedule",
+            "ctaHref": "contact.html",
+            "prep": [
+                "Complete the pre-visit intake form",
+                "Minimize caffeine 4h before",
+                "Bring a notebook for action plans"
+            ]
+        },
+        {
+            "icon": "clipboard",
+            "number": "05",
+            "title": "Corporate Health",
+            "description": "Executive physicals and administrative paperwork completed with clinical depth and efficiency for busy professionals.",
+            "price": "$90+",
+            "duration": "30-60 min",
+            "ctaText": "Inquire",
+            "ctaHref": "#",
+            "prep": [
+                "Bring specialized forms from employer",
+                "Immunization records",
+                "Glasses or contacts for vision screening"
+            ]
+        },
+        {
+            "icon": "refresh",
+            "number": "06",
+            "title": "Follow-Up Optimization",
+            "description": "Ongoing monitoring to ensure your treatment plan is delivering the expected results. Adjustments made in real-time.",
+            "price": "$65",
+            "duration": "15 min",
+            "ctaText": "Check In",
+            "ctaHref": "contact.html",
+            "prep": [
+                "Bring your home monitoring logs",
+                "Note any changes in symptoms",
+                "Prepare 2 questions for the NP"
+            ]
+        }
+    ],
+    "notOffered": {
+        "title": "Our Clinical Limits",
+        "subtitle": "Knowing our scope ensures you receive the safest care.",
+        "items": [
+            {
+                "title": "Critical Emergencies",
+                "description": "We do not treat life-threatening conditions (chest pain, stroke symptoms). Dial 911 for immediate emergency response."
+            },
+            {
+                "title": "Chronic Pain Management",
+                "description": "We do not manage long-term narcotic prescriptions or specialized pain clinics. Please consult your primary care physician."
+            },
+            {
+                "title": "Surgical Referrals",
+                "description": "Nexus Health does not provide direct surgical consultations. We coordinate with your family doctor for specialist paths."
+            }
+        ]
+    }
+}

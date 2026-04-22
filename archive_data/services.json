@@ -1,0 +1,101 @@
+{
+    "banner": {
+        "title": "Our Services",
+        "subtitle": "Comprehensive acute care services with transparent pricing"
+    },
+    "header": {
+        "badge": "What We Offer",
+        "title": "Services & Pricing",
+        "subtitle": "All services are fee-for-service. Payment is due at the time of your visit."
+    },
+    "services": [
+        {
+            "icon": "stethoscope",
+            "number": "01",
+            "title": "Acute Care Visit",
+            "description": "Treatment for sudden illnesses, injuries, or flare-ups of existing conditions. Our clinic offers the same convenience as the traditional walk-in but with booked same-day appointments.",
+            "price": "$70",
+            "duration": "20 min",
+            "ctaText": "Book Now",
+            "ctaHref": "#"
+        },
+        {
+            "icon": "microscope",
+            "number": "02",
+            "title": "Procedure Visit",
+            "description": "Minor medical procedures performed on-site by experienced Nurse Practitioners. Contact us to book your procedure visit.",
+            "price": "$40",
+            "duration": "15 min",
+            "ctaText": "Contact to Book",
+            "ctaHref": "contact.html"
+        },
+        {
+            "icon": "pill",
+            "number": "03",
+            "title": "Prescription Renewals",
+            "description": "Quick and convenient prescription renewals. Get your medications renewed without excessive wait times or difficulty getting an appointment.",
+            "price": "$30+",
+            "duration": "15-35 min",
+            "ctaText": "Book Now",
+            "ctaHref": "#"
+        },
+        {
+            "icon": "brain",
+            "number": "04",
+            "title": "Mental Health Visit (Virtual)",
+            "description": "Virtual acute care mental health support for ages 4+. Evidence-based mental health care from the comfort and privacy of your home.",
+            "price": "$150",
+            "duration": "60 min",
+            "ctaText": "Contact to Book",
+            "ctaHref": "contact.html"
+        },
+        {
+            "icon": "clipboard",
+            "number": "05",
+            "title": "Forms & Paperwork",
+            "description": "Medical forms, doctor's notes, sick notes, and other health-related paperwork completed efficiently and professionally.",
+            "price": "$30+",
+            "duration": "15-45 min",
+            "ctaText": "Book Now",
+            "ctaHref": "#"
+        },
+        {
+            "icon": "refresh",
+            "number": "06",
+            "title": "Follow Up",
+            "description": "Follow-up appointments to monitor your progress and ensure your treatment plan is working effectively for your condition.",
+            "price": "$55",
+            "duration": "15 min",
+            "ctaText": "Contact to Book",
+            "ctaHref": "contact.html"
+        },
+        {
+            "icon": "home",
+            "number": "07",
+            "title": "Home Visit",
+            "description": "In-home care visits for patients who are unable to travel to the clinic. Follow us on social media for same-day availability updates.",
+            "price": "Varies",
+            "duration": "Varies",
+            "ctaText": "Contact to Book",
+            "ctaHref": "contact.html"
+        }
+    ],
+    "notOffered": {
+        "title": "What We Don't Offer",
+        "subtitle": "Understanding our scope helps you find the right care.",
+        "items": [
+            {
+                "title": "Emergency Care",
+                "description": "For life-threatening emergencies, please call 911 or visit your nearest Emergency Department immediately."
+            },
+            {
+                "title": "Primary / Family Care",
+                "description": "We do not provide ongoing primary care or act as a substitute for a family physician. We focus on acute, urgent needs."
+            },
+            {
+                "title": "Specialist Referrals",
+                "description": "We are unable to provide direct referrals to specialists. Please consult your family physician for specialist referrals."
+            }
+        ]
+    }
+}

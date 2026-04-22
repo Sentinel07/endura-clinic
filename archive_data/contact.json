@@ -1,0 +1,79 @@
+{
+    "banner": {
+        "title": "Contact Us",
+        "subtitle": "We'd love to hear from you"
+    },
+    "infoCards": [
+        {
+            "icon": "map-pin",
+            "title": "Address",
+            "html": "1-496 Talbot St.<br>Inside Cura Clinic<br>St. Thomas, ON N5P 1C2"
+        },
+        {
+            "icon": "phone",
+            "title": "Contact",
+            "html": "<strong>Phone:</strong> 226-773-5800<br><strong>Fax:</strong> 877-349-2879<br><strong>Email:</strong> <a href='mailto:info@npacc.ca'>info@npacc.ca</a>"
+        },
+        {
+            "icon": "clock",
+            "title": "Hours",
+            "html": "During our launch phase, our clinic is open daily with varying hours. To see current availability, please visit our <a href='#'>booking platform (JaneApp)</a> where you can view up-to-date availability."
+        },
+        {
+            "icon": "alert",
+            "title": "Important Note",
+            "html": "During our launch phase, we do not have a dedicated receptionist. We recommend sending a text message or email for a quicker response. Someone will aim to return your call within 48 hours."
+        }
+    ],
+    "form": {
+        "title": "Send Us a Message",
+        "fields": [
+            {
+                "id": "name",
+                "label": "Full Name",
+                "type": "text",
+                "placeholder": "Your full name",
+                "required": true
+            },
+            {
+                "id": "email",
+                "label": "Email Address",
+                "type": "email",
+                "placeholder": "your@email.com",
+                "required": true
+            },
+            {
+                "id": "phone",
+                "label": "Phone Number",
+                "type": "tel",
+                "placeholder": "(226) 000-0000",
+                "required": false
+            },
+            {
+                "id": "subject",
+                "label": "Subject",
+                "type": "select",
+                "placeholder": "Select a subject...",
+                "required": false,
+                "options": [
+                    "Booking Inquiry",
+                    "Service Question",
+                    "Billing / Fees",
+                    "General Inquiry"
+                ]
+            },
+            {
+                "id": "message",
+                "label": "Message",
+                "type": "textarea",
+                "placeholder": "How can we help you?",
+                "required": true
+            }
+        ],
+        "submitText": "Send Message →"
+    },
+    "map": {
+        "placeholder": "📍 Map — 1-496 Talbot St, St. Thomas, ON",
+        "embedUrl": ""
+    }
+}

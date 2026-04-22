@@ -1,0 +1,104 @@
+{
+  "site": {
+    "name": "Nexus Health",
+    "fullName": "Nexus Health Nurse Practitioner Clinic",
+    "logoInitials": "NH",
+    "tagline": "Modern healthcare solutions for a faster recovery in London, Ontario",
+    "description": "Nexus Health combines advanced clinical expertise with a patient-first approach to provide efficient, high-quality acute care.",
+    "copyright": "© 2026 Nexus Health NP Clinic — All Rights Reserved"
+  },
+  "announcement": {
+    "text": "Join our virtual waitlist at",
+    "bookingLinkText": "nexus-booking.ca",
+    "bookingUrl": "#",
+    "marquee": "Free Healthcare Clinic Camp — Next Friday, March 6th. All acute care services at 50% discount. Limited initial consultation seats remaining. Book your assessment today.",
+    "socialLinks": [
+      {
+        "platform": "Facebook",
+        "icon": "facebook",
+        "url": "#"
+      },
+      {
+        "platform": "Instagram",
+        "icon": "instagram",
+        "url": "#"
+      }
+    ],
+    "liveStatus": {
+      "enabled": true,
+      "waitTime": "12 mins",
+      "label": "Current Wait",
+      "pulse": true
+    },
+    "whatsapp": {
+      "enabled": true,
+      "number": "15195550123",
+      "message": "Hello Nexus Health, I have a clinical inquiry."
+    }
+  },
+  "contact": {
+    "email": "care@nexushealth.ca",
+    "phone": "519-555-0123",
+    "fax": "519-555-0124",
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "geo": {
+      "latitude": "42.9849",
+      "longitude": "-81.2453"
+    },
+    "address": {
+      "line1": "200-88 Richmond St.",
+      "line2": "Nexus Professional Center",
+      "city": "London",
+      "province": "ON",
+      "postal": "N6A 3K8"
+    },
+    "seo": {
+      "keywords": "Nurse Practitioner London Ontario, acute care, clinic, health optimization, recovery protocols, healthcare London, private clinic",
+      "googleVerification": "placeholder-code"
+    }
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "About Us",
+      "href": "about.html"
+    },
+    {
+      "label": "Our Services",
+      "href": "services.html"
+    },
+    {
+      "label": "Meet the Team",
+      "href": "team.html"
+    },
+    {
+      "label": "Contact Us",
+      "href": "contact.html"
+    },
+    {
+      "label": "Triage Assistant",
+      "href": "triage.html"
+    },
+    {
+      "label": "FAQ",
+      "href": "faq.html"
+    }
+  ],
+  "footerPolicies": [
+    {
+      "label": "Privacy Policy",
+      "href": "#"
+    },
+    {
+      "label": "Terms & Conditions",
+      "href": "#"
+    },
+    {
+      "label": "Social Media Policy",
+      "href": "#"
+    }
+  ]
+}

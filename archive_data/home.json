@@ -1,0 +1,133 @@
+{
+    "hero": {
+        "title": "Nurse Practitioner Acute Care Clinic",
+        "subtitle": "A private fee-for-service Nurse Practitioner-led acute care clinic in St. Thomas, Ontario. Same-day booked appointments to get you in and out fast.",
+        "ctaPrimary": {
+            "text": "Our Services",
+            "href": "#services"
+        },
+        "ctaSecondary": {
+            "text": "Book Now →",
+            "href": "contact.html"
+        },
+        "backgroundImage": "assets/clinic-exterior.png"
+    },
+    "services": {
+        "badge": "Fee-For-Service",
+        "title": "What We Offer",
+        "subtitle": "Fast, effective treatment for urgent but non-life-threatening health issues with transparent pricing.",
+        "items": [
+            {
+                "icon": "stethoscope",
+                "title": "Acute Care Visit",
+                "description": "Treatment for sudden illnesses, injuries, or flare-ups of existing conditions that need attention quickly.",
+                "price": "$70",
+                "duration": "20 min",
+                "ctaText": "Read More",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "brain",
+                "title": "Mental Health Visit",
+                "description": "Virtual acute care mental health support for ages 4+. Compassionate, evidence-based mental health care.",
+                "price": "$150",
+                "duration": "60 min",
+                "caption": "Ages 4+",
+                "ctaText": "Read More",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "pill",
+                "title": "Prescription Renewal",
+                "description": "Quick and convenient prescription renewals without the long wait. Get your medications on time.",
+                "price": "$30+",
+                "duration": "15-35 min",
+                "ctaText": "Read More",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "microscope",
+                "title": "Procedure Visit",
+                "description": "Minor medical procedures performed on-site by experienced Nurse Practitioners in a comfortable setting.",
+                "price": "$40",
+                "duration": "15 min",
+                "ctaText": "Read More",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "clipboard",
+                "title": "Forms & Paperwork",
+                "description": "Medical forms, doctor's notes, and paperwork completed efficiently and professionally.",
+                "price": "$30+",
+                "duration": "15-45 min",
+                "ctaText": "Read More",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "refresh",
+                "title": "Follow Up",
+                "description": "Follow-up appointments to monitor your progress and ensure your treatment plan is working effectively.",
+                "price": "$55",
+                "duration": "15 min",
+                "ctaText": "Read More",
+                "ctaHref": "services.html"
+            }
+        ]
+    },
+    "mission": {
+        "badge": "Our Mission",
+        "title": "Supporting Our Community",
+        "text": "At NPACC, our mission is to support our community members in receiving exceptional care without unnecessary delays by expediting access to healthcare through a private, fee-for-service model.",
+        "ctaText": "Learn More",
+        "ctaHref": "about.html"
+    },
+    "resources": {
+        "badge": "Resources",
+        "title": "Handouts, Communities & Videos",
+        "subtitle": "Explore trusted health information curated by our expert team.",
+        "items": [
+            {
+                "icon": "file",
+                "title": "Patient Handouts",
+                "description": "Simplified and summarized key information on many health conditions. Take control of your health.",
+                "ctaText": "See More",
+                "ctaHref": "#"
+            },
+            {
+                "icon": "users",
+                "title": "Communities",
+                "description": "Online communities connecting people facing similar health challenges with support and shared experiences.",
+                "ctaText": "See More",
+                "ctaHref": "#"
+            },
+            {
+                "icon": "video",
+                "title": "Patient Videos",
+                "description": "Expert-guided patient education videos on medical conditions, treatments, and wellness topics.",
+                "ctaText": "See More",
+                "ctaHref": "#"
+            }
+        ]
+    },
+    "testimonials": {
+        "badge": "Patient Reviews",
+        "title": "What Our Clients Say",
+        "items": [
+            {
+                "name": "Sarah J.",
+                "role": "Local Resident",
+                "text": "The fastest medical care I've ever received in St. Thomas. I booked at 10 AM and was seen by 2 PM. Worth every penny for the peace of mind."
+            },
+            {
+                "name": "Michael R.",
+                "role": "Parent of 2",
+                "text": "Having access to a Nurse Practitioner for my kids' ear infections without waiting 8 hours in the ER is a game changer. Compassionate and extremely professional."
+            },
+            {
+                "name": "Elena P.",
+                "role": "Regular Patient",
+                "text": "Truly professional and thorough clinicians. They explained my treatment plan in detail and followed up quickly with my results. Highly recommend NPACC!"
+            }
+        ]
+    }
+}

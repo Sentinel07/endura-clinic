@@ -1,0 +1,102 @@
+{
+    "hero": {
+        "title": "Faster Care. Better Health.",
+        "subtitle": "Skip the wait and experience modern healthcare designed around your life. Professional, private, and efficient.",
+        "ctaPrimary": "Book Appointment",
+        "ctaSecondary": "Explore Services",
+        "backgroundImage": "assets/clinic-exterior.png"
+    },
+    "services": {
+        "badge": "Advanced Care",
+        "title": "Our Specialized Focus",
+        "subtitle": "We provide targeted medical solutions for acute needs and long-term wellness optimization.",
+        "items": [
+            {
+                "icon": "stethoscope",
+                "title": "Immediate Care",
+                "description": "Rapid assessment and treatment for infections, minor injuries, and sudden health concerns. Same-day bookings.",
+                "price": "$85",
+                "duration": "20 min",
+                "ctaText": "Book Now",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "brain",
+                "title": "Mental Wellness",
+                "description": "Holistic support for acute stress, anxiety, and burnout. Compassionate care in a private, supportive environment.",
+                "price": "$160",
+                "duration": "50 min",
+                "caption": "Virtual Available",
+                "ctaText": "Learn More",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "pill",
+                "title": "Pharmacy Care",
+                "description": "Medication management and prescription renewals. Ensure your treatment plan is optimized for your biology.",
+                "price": "$40",
+                "duration": "15 min",
+                "ctaText": "View Rates",
+                "ctaHref": "services.html"
+            },
+            {
+                "icon": "microscope",
+                "title": "Diagnostic Screenings",
+                "description": "On-site point-of-care testing and advanced lab work interpretation to get you answers faster.",
+                "price": "$50+",
+                "duration": "15 min",
+                "ctaText": "See Tests",
+                "ctaHref": "services.html"
+            }
+        ]
+    },
+    "mission": {
+        "badge": "The Nexus Way",
+        "title": "Empowering Your Recovery",
+        "text": "At Nexus Health, we believe healthcare should be frictionless. Our mission is to combine medical excellence with modern efficiency to get you back to your best self, faster.",
+        "ctaText": "Our Story",
+        "ctaHref": "about.html"
+    },
+    "resources": {
+        "badge": "Insights",
+        "title": "Health Optimization",
+        "subtitle": "Expert guides on nutrition, mental performance, and preventative care.",
+        "items": [
+            {
+                "icon": "file",
+                "title": "Recovery Protocols",
+                "description": "Evidence-based guides for recovering from common acute illnesses efficiently.",
+                "ctaText": "Read Guide",
+                "ctaHref": "protocols.html"
+            },
+            {
+                "icon": "video",
+                "title": "Wellness Hub",
+                "description": "Video tutorials on stress management and physical health optimization.",
+                "ctaText": "Watch Now",
+                "ctaHref": "hub.html"
+            }
+        ]
+    },
+    "testimonials": {
+        "badge": "Success Stories",
+        "title": "What Our Clients Say",
+        "items": [
+            {
+                "name": "Jordan P.",
+                "role": "Software Architect",
+                "text": "The efficiency here is unmatched. I was seen exactly on time and the NP actually listened to my concerns. A total game changer for busy professionals."
+            },
+            {
+                "name": "Elena M.",
+                "role": "Fitness Coach",
+                "text": "I came in for a minor injury and was back to my training schedule within days thanks to their rapid diagnostic approach. Highly recommend!"
+            },
+            {
+                "name": "Robert S.",
+                "role": "Small Business Owner",
+                "text": "Private healthcare done right. Transparent pricing and exceptional clinical care. Nexus Health is my first choice for anything urgent."
+            }
+        ]
+    }
+}

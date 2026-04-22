@@ -1,0 +1,47 @@
+{
+    "banner": {
+        "title": "Recovery Protocols",
+        "subtitle": "Step-by-step clinical guides to help you return to peak performance."
+    },
+    "protocols": [
+        {
+            "id": "respiratory-recovery",
+            "icon": "stethoscope",
+            "title": "Respiratory Support Plan",
+            "description": "Evidence-based strategies for recovering from seasonal infections and congestion.",
+            "steps": [
+                "Hydration: Aim for 3L of water daily to thin mucus.",
+                "Steam Therapy: 15 minutes of steam inhalation twice daily.",
+                "Rest Protocol: 9 hours of sleep with head elevated.",
+                "Medication: Follow the prescribed anti-inflammatory schedule."
+            ],
+            "estimatedTime": "5-7 Days"
+        },
+        {
+            "id": "acute-strain",
+            "icon": "activity",
+            "title": "Soft Tissue Strain Relief",
+            "description": "Immediate protocols for minor muscle strains and joint discomfort.",
+            "steps": [
+                "Protection: Avoid weight-bearing for the first 24 hours.",
+                "Ice: 15 minutes on, 60 minutes off for the first 48 hours.",
+                "Compression: Use a medical-grade wrap to limit swelling.",
+                "Elevation: Keep the affected limb above heart level."
+            ],
+            "estimatedTime": "3-10 Days"
+        },
+        {
+            "id": "burnout-reset",
+            "icon": "brain",
+            "title": "Cognitive Burnout Reset",
+            "description": "A clinical framework for recovering from acute mental fatigue and professional stress.",
+            "steps": [
+                "Digital Detox: Zero screen time 2 hours before bed.",
+                "Box Breathing: 4-4-4-4 cycle for 5 minutes when stressed.",
+                "Light Exposure: 20 minutes of sun within 1 hour of waking.",
+                "Prioritization: List only 3 non-negotiable tasks per day."
+            ],
+            "estimatedTime": "14 Days"
+        }
+    ]
+}

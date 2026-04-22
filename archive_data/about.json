@@ -1,0 +1,48 @@
+{
+    "banner": {
+        "title": "About Us",
+        "subtitle": "Accessible, timely healthcare for our community"
+    },
+    "sections": [
+        {
+            "badge": "Who We Are",
+            "title": "Bridging the Healthcare Gap",
+            "paragraphs": [
+                "Ontario's healthcare system is currently facing significant challenges, and our community is no exception. Our emergency department is overwhelmed by persons seeking care for acute but non-life threatening conditions, leading to excessively long wait times and overcrowding.",
+                "There are primary care physician shortages leaving many residents without access to a family doctor and consistent care. Not only does this compel someone to use the emergency room or walk-in clinic more often, but they often seek care at later stages, resulting in more advanced health conditions."
+            ],
+            "image": "assets/clinic-interior.png",
+            "iconName": "hospital"
+        },
+        {
+            "badge": "Nurse Practitioners",
+            "title": "Advanced Practice Nurses",
+            "paragraphs": [
+                "A Nurse Practitioner (NP) is a highly trained and experienced registered nurse with advanced education and clinical training. The NP scope of practice includes:"
+            ],
+            "bulletPoints": [
+                "Assessment and diagnosis",
+                "Prescribing medications",
+                "Ordering and interpreting diagnostic tests",
+                "Treatment and management of conditions"
+            ],
+            "image": "assets/nurse-1.png",
+            "iconName": "stethoscope",
+            "reversed": true
+        },
+        {
+            "badge": "Our Goal",
+            "title": "Reducing ER Overcrowding",
+            "paragraphs": [
+                "NPACC seeks to fill a critical healthcare gap in our community by providing residents with timely, accessible care for non-life-threatening but urgent medical issues, thus reducing the burden on emergency departments and filling gaps in primary care access.",
+                "By providing patients with timely access to care for acute health concerns, NPACC will prevent minor issues from escalating into severe conditions requiring hospitalization, improving health outcomes and decreasing the burden on our overwhelmed health care system."
+            ],
+            "cta": {
+                "text": "View Our Services →",
+                "href": "services.html"
+            },
+            "image": "assets/clinic-exterior.png",
+            "iconName": "heart"
+        }
+    ]
+}

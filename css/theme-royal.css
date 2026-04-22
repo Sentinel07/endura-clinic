@@ -1,0 +1,26 @@
+/* Theme 5: Royal Elegance — Premium, sophisticated */
+:root {
+    --primary: #7c3aed;
+    --primary-light: #8b5cf6;
+    --primary-dark: #6d28d9;
+    --accent: #d97706;
+    --accent-light: #f59e0b;
+    --bg: #faf5ff;
+    --bg-alt: #f3e8ff;
+    --bg-card: #ffffff;
+    --text: #1e1b4b;
+    --text-muted: #6b7280;
+    --text-on-primary: #ffffff;
+    --border: #e9d5ff;
+    --shadow-sm: 0 1px 3px rgba(124, 58, 237, .07);
+    --shadow-md: 0 4px 16px rgba(124, 58, 237, .1);
+    --shadow-lg: 0 10px 40px rgba(124, 58, 237, .14);
+    --nav-bg: rgba(250, 245, 255, .92);
+    --nav-text: #1e1b4b;
+    --gradient: linear-gradient(135deg, #7c3aed, #d97706);
+    --hero-overlay: linear-gradient(135deg, rgba(124, 58, 237, .88), rgba(217, 119, 6, .75));
+    --announcement-bg: #7c3aed;
+    --announcement-text: #faf5ff;
+    --footer-bg: #1e1b4b;
+    --footer-text: #a78bfa;
+}

@@ -1,0 +1,79 @@
+{
+    "banner": {
+        "title": "Contact Us",
+        "subtitle": "We'd love to hear from you"
+    },
+    "infoCards": [
+        {
+            "icon": "map-pin",
+            "title": "Nexus Headquarters",
+            "html": "200-88 Richmond St.<br>Nexus Professional Center<br>London, ON N6A 3K8"
+        },
+        {
+            "icon": "phone",
+            "title": "Direct Contact",
+            "html": "<strong>Phone:</strong> 519-555-0123<br><strong>Fax:</strong> 519-555-0124<br><strong>Email:</strong> <a href='mailto:care@nexushealth.ca'>care@nexushealth.ca</a>"
+        },
+        {
+            "icon": "clock",
+            "title": "Clinical Hours",
+            "html": "Monday – Friday: 8:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 2:00 PM<br>Available by appointment only."
+        },
+        {
+            "icon": "alert",
+            "title": "Waitlist Status",
+            "html": "We are currently accepting new patients for health optimization plans. Acute care wait times average less than 4 hours for same-day bookings."
+        }
+    ],
+    "form": {
+        "title": "Send Us a Message",
+        "fields": [
+            {
+                "id": "name",
+                "label": "Full Name",
+                "type": "text",
+                "placeholder": "Your full name",
+                "required": true
+            },
+            {
+                "id": "email",
+                "label": "Email Address",
+                "type": "email",
+                "placeholder": "your@email.com",
+                "required": true
+            },
+            {
+                "id": "phone",
+                "label": "Phone Number",
+                "type": "tel",
+                "placeholder": "(226) 000-0000",
+                "required": false
+            },
+            {
+                "id": "subject",
+                "label": "Subject",
+                "type": "select",
+                "placeholder": "Select a subject...",
+                "required": false,
+                "options": [
+                    "Booking Inquiry",
+                    "Service Question",
+                    "Billing / Fees",
+                    "General Inquiry"
+                ]
+            },
+            {
+                "id": "message",
+                "label": "Message",
+                "type": "textarea",
+                "placeholder": "How can we help you?",
+                "required": true
+            }
+        ],
+        "submitText": "Send Message →"
+    },
+    "map": {
+        "placeholder": "📍 Map — 1-496 Talbot St, St. Thomas, ON",
+        "embedUrl": ""
+    }
+}

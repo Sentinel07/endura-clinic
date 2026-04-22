@@ -1,0 +1,102 @@
+{
+    "triage": {
+        "title": "Patient Triage Assistant",
+        "description": "Answer a few questions to find the right clinical path for your needs. This is not a medical diagnosis.",
+        "startNode": "concern",
+        "nodes": {
+            "concern": {
+                "question": "What is your primary concern today?",
+                "options": [
+                    {
+                        "text": "Acute Symptoms (Fever, Pain, Injury)",
+                        "next": "duration"
+                    },
+                    {
+                        "text": "Mental Health & Stress",
+                        "next": "mental_health"
+                    },
+                    {
+                        "text": "Routine Checkup or Prevention",
+                        "next": "prevention"
+                    }
+                ]
+            },
+            "duration": {
+                "question": "How long have you been experiencing these symptoms?",
+                "options": [
+                    {
+                        "text": "Less than 24 hours",
+                        "next": "acute_recommendation"
+                    },
+                    {
+                        "text": "More than 24 hours",
+                        "next": "assessment_recommendation"
+                    }
+                ]
+            },
+            "mental_health": {
+                "question": "What is your main goal for mental wellness?",
+                "options": [
+                    {
+                        "text": "Stress & Anxiety Management",
+                        "next": "wellness_recommendation"
+                    },
+                    {
+                        "text": "Cognitive Performance & Sleep",
+                        "next": "hub_recommendation"
+                    }
+                ]
+            },
+            "prevention": {
+                "question": "Are you looking for a specific optimization?",
+                "options": [
+                    {
+                        "text": "Metabolic & Weight Health",
+                        "next": "metabolic_recommendation"
+                    },
+                    {
+                        "text": "General Physical Assessment",
+                        "next": "assessment_recommendation"
+                    }
+                ]
+            },
+            "acute_recommendation": {
+                "type": "result",
+                "title": "Immediate Acute Care Assessment",
+                "description": "Based on your recent symptoms, we recommend an Immediate Acute Care assessment. Please visit our Recovery Protocols page for immediate home care steps while you wait.",
+                "cta": "Book Acute Clinic",
+                "url": "contact.html",
+                "secondaryUrl": "protocols.html",
+                "secondaryText": "View Recovery Protocols"
+            },
+            "assessment_recommendation": {
+                "type": "result",
+                "title": "Comprehensive Clinical Assessment",
+                "description": "For prolonged symptoms or general health, a Comprehensive Clinical Assessment is the best next step for a detailed diagnosis.",
+                "cta": "Book Assessment",
+                "url": "contact.html"
+            },
+            "wellness_recommendation": {
+                "type": "result",
+                "title": "Wellness Coaching",
+                "description": "Our wellness coaching helps manage stress and lifestyle factors that impact your overall health.",
+                "cta": "Book Wellness Session",
+                "url": "contact.html"
+            },
+            "hub_recommendation": {
+                "type": "result",
+                "title": "Explore the Wellness Hub",
+                "description": "Your goals align perfectly with the educational resources in our specialized Wellness Hub.",
+                "cta": "Visit Wellness Hub",
+                "url": "hub.html"
+            },
+            "metabolic_recommendation": {
+                "type": "result",
+                "title": "Metabolic Health Assessment",
+                "description": "Focus on your foundation with a specialized metabolic health workup.",
+                "cta": "Book Metabolic Visit",
+                "url": "contact.html"
+            }
+        }
+    }
+}

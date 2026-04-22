@@ -1,0 +1,49 @@
+{
+    "banner": {
+        "title": "Our Philosophy",
+        "subtitle": "Bridging the gap between medical expertise and modern efficiency."
+    },
+    "sections": [
+        {
+            "badge": "Our Vision",
+            "title": "Modernizing Patient Care",
+            "paragraphs": [
+                "Nexus Health was born from a simple observation: healthcare takes too long. We've redesigned the clinic experience from the ground up to prioritize your time without compromising on depth of care.",
+                "By leveraging better scheduling and focused clinical hours, we ensure you spend more time with your provider and zero time in a waiting room."
+            ],
+            "image": "assets/clinic-interior.png",
+            "iconName": "hospital"
+        },
+        {
+            "badge": "Expertise",
+            "title": "The Nexus Team",
+            "paragraphs": [
+                "Our clinic is led by board-certified Nurse Practitioners who bring decades of combined experience in emergency medicine, primary care, and wellness optimization.",
+                "We operate with full autonomy to diagnose, prescribe, and manage your acute health needs with precision and empathy."
+            ],
+            "bulletPoints": [
+                "Integrated treatment plans",
+                "Direct provider communication",
+                "Advanced metabolic screening",
+                "Proactive wellness strategies"
+            ],
+            "image": "assets/nurse-1.png",
+            "iconName": "stethoscope",
+            "reversed": true
+        },
+        {
+            "badge": "Commitment",
+            "title": "A Partner in Health",
+            "paragraphs": [
+                "We don't just treat symptoms; we partner with you to understand the root cause of your acute concerns and provide actionable recovery protocols.",
+                "Nexus Health is proud to serve the London community as a private alternative that helps reduce the strain on local urgent care centers."
+            ],
+            "cta": {
+                "text": "Meet the Team →",
+                "href": "team.html"
+            },
+            "image": "assets/clinic-exterior.png",
+            "iconName": "heart"
+        }
+    ]
+}

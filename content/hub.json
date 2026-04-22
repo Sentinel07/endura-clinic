@@ -1,0 +1,46 @@
+{
+    "banner": {
+        "title": "Wellness Hub",
+        "subtitle": "A curated library of resources for proactive health optimization."
+    },
+    "sections": [
+        {
+            "title": "Video Education",
+            "subtitle": "Learn directly from our clinicians on these key optimization topics.",
+            "items": [
+                {
+                    "title": "Metabolic Mastery",
+                    "description": "Understanding how your biology impacts your energy levels and focus.",
+                    "type": "Video",
+                    "duration": "12 min",
+                    "link": "#"
+                },
+                {
+                    "title": "Sleep Architecture",
+                    "description": "Advanced protocols for deepening REM and deep sleep cycles.",
+                    "type": "Video",
+                    "duration": "15 min",
+                    "link": "#"
+                }
+            ]
+        },
+        {
+            "title": "Community & Support",
+            "subtitle": "Connect with others on similar wellness journeys.",
+            "items": [
+                {
+                    "title": "Nexus Performance Group",
+                    "description": "Our private community for clients focused on high-performance health.",
+                    "type": "Community",
+                    "link": "#"
+                },
+                {
+                    "title": "Mental Resilience Circle",
+                    "description": "Weekly virtual check-ins for stress management and cognitive health.",
+                    "type": "Support",
+                    "link": "#"
+                }
+            ]
+        }
+    ]
+}

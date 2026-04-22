@@ -1,0 +1,26 @@
+/* Theme 4: Ocean Breeze — Calm, trustworthy, fresh */
+:root {
+    --primary: #0e7490;
+    --primary-light: #0891b2;
+    --primary-dark: #155e75;
+    --accent: #14b8a6;
+    --accent-light: #2dd4bf;
+    --bg: #ecfdf5;
+    --bg-alt: #d1fae5;
+    --bg-card: #ffffff;
+    --text: #064e3b;
+    --text-muted: #6b7280;
+    --text-on-primary: #ffffff;
+    --border: #a7f3d0;
+    --shadow-sm: 0 1px 3px rgba(14, 116, 144, .07);
+    --shadow-md: 0 4px 16px rgba(14, 116, 144, .1);
+    --shadow-lg: 0 10px 40px rgba(14, 116, 144, .14);
+    --nav-bg: rgba(236, 253, 245, .92);
+    --nav-text: #064e3b;
+    --gradient: linear-gradient(135deg, #0e7490, #14b8a6);
+    --hero-overlay: linear-gradient(135deg, rgba(14, 116, 144, .88), rgba(20, 184, 166, .78));
+    --announcement-bg: #0e7490;
+    --announcement-text: #ecfdf5;
+    --footer-bg: #022c22;
+    --footer-text: #6ee7b7;
+}

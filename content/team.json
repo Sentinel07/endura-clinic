@@ -1,0 +1,32 @@
+{
+    "banner": {
+        "title": "The Nexus Team",
+        "subtitle": "Experienced clinicians dedicated to your health optimization."
+    },
+    "members": [
+        {
+            "name": "Dr. Elena Vance",
+            "role": "Lead Nurse Practitioner",
+            "bio": "Dr. Vance specializes in metabolic health and acute care. With over 15 years of experience in emergency medicine, she leads the clinical vision at Nexus Health.",
+            "photo": "assets/nurse-1.png",
+            "iconName": "stethoscope",
+            "photoIcon": "👩‍⚕️"
+        },
+        {
+            "name": "Marcus Thorne",
+            "role": "Operations & Clinical RN",
+            "bio": "Marcus ensures every patient journey at Nexus is seamless. He manages clinic operations and specializes in patient recovery protocols with a focus on efficiency.",
+            "photo": "assets/nurse-2.png",
+            "iconName": "users",
+            "photoIcon": "👨‍⚕️"
+        },
+        {
+            "name": "Sarah Jenkins",
+            "role": "Mental Health Specialist",
+            "bio": "Sarah provides acute support for stress and cognitive performance. She integrates behavioral science with clinical care to support mental resilience and clarity.",
+            "photo": "assets/nurse-3.png",
+            "iconName": "brain",
+            "photoIcon": "🧠"
+        }
+    ]
+}

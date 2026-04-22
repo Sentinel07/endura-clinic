@@ -1,0 +1,57 @@
+{
+    "banner": {
+        "title": "Meet the Team",
+        "subtitle": "The nurse practitioners and social workers behind your care"
+    },
+    "members": [
+        {
+            "name": "Shelby Ethier",
+            "role": "Founder & Nurse Practitioner",
+            "photo": "assets/nurse-1.png",
+            "photoIcon": "👩‍⚕️",
+            "bio": "Shelby has been a nurse since 2015, working in mental health and orthopedics/trauma. She graduated from Western University's NP Program in 2020 and completed a post-graduate certification in Mental Health and Addictions through the University of Toronto."
+        },
+        {
+            "name": "Sonia Kaushal",
+            "role": "Nurse Practitioner",
+            "photo": "assets/nurse-2.png",
+            "photoIcon": "👩‍⚕️",
+            "bio": "Sonia graduated from Ryerson University's NP program in 2015. She has worked in primary care and virtual care, and is passionate about health promotion and disease prevention. Her motto: \"compassion with competence.\""
+        },
+        {
+            "name": "Justine Jewell",
+            "role": "Nurse Practitioner",
+            "photo": "assets/nurse-3.png",
+            "photoIcon": "👩‍⚕️",
+            "bio": "Justine has over 25 years of experience in emergency, primary, and complex care with expertise in women's health and menopause management. She has taught at Western University, Fanshawe College, and the University of Calgary in Qatar."
+        },
+        {
+            "name": "Heather Scott",
+            "role": "Registered Social Worker",
+            "photo": "assets/social-worker-1.png",
+            "photoIcon": "👩‍💼",
+            "bio": "Heather has over a decade of experience in crisis intervention and solution-focused approaches with children, youth, and families. She is an approved provider for NIHB and VQRP, and has been an on-call firefighter since 2017."
+        },
+        {
+            "name": "Sara Ndombele",
+            "role": "Nurse Practitioner",
+            "photo": "assets/nurse-2.png",
+            "photoIcon": "👩‍⚕️",
+            "bio": "Sara recently earned her Masters of Nursing – Primary Health Care NP from Western University. With over seven years of acute care nursing experience, she is dedicated to delivering high-quality, evidence-based primary care."
+        },
+        {
+            "name": "Raquel Harris-Wright",
+            "role": "Registered Social Worker",
+            "photo": "assets/social-worker-1.png",
+            "photoIcon": "👩‍💼",
+            "bio": "Raquel is a compassionate mental health counsellor with extensive experience providing holistic, client-centered care. She works with diverse communities including BIPOC individuals, youth, and those with co-occurring mental health challenges."
+        },
+        {
+            "name": "Jessie Shackleton",
+            "role": "Virtual Medical Office Assistant",
+            "photo": "assets/social-worker-1.png",
+            "photoIcon": "👩‍💻",
+            "bio": "Jessie is a Social Service Worker graduate with over eight years working with children and families. She supports the clinic remotely as Medical Office Assistant, keeping operations organized and assisting with administrative tasks."
+        }
+    ]
+}

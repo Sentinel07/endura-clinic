@@ -1,0 +1,24 @@
+{
+    "banner": {
+        "title": "Patient FAQ",
+        "subtitle": "Everything you need to know about the Nexus Health experience."
+    },
+    "questions": [
+        {
+            "question": "What is Nexus Health?",
+            "answer": "Nexus Health is a private, Nurse Practitioner-led clinic specializing in acute care and health optimization. We provide a fee-for-service alternative to traditional walk-in clinics."
+        },
+        {
+            "question": "How do I book an appointment?",
+            "answer": "All appointments are booked through our virtual platform, Nexus Booking. We do not accept walk-ins to ensure that our scheduled patients receive dedicated on-time care."
+        },
+        {
+            "question": "Does OHIP cover these visits?",
+            "answer": "As a private clinic, our services are fee-for-service and not covered by OHIP. However, many extended health insurance plans cover Nurse Practitioner visits. We provide a detailed receipt for reimbursement."
+        },
+        {
+            "question": "Can you prescribe medications?",
+            "answer": "Yes, our Nurse Practitioners have full prescribing authority in Ontario and can manage most medications, renewals, and metabolic treatment plans."
+        }
+    ]
+}

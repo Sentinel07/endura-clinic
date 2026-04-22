@@ -1,0 +1,42 @@
+{
+    "banner": {
+        "title": "Fee-For-Service FAQ",
+        "subtitle": "Transparent pricing you can trust"
+    },
+    "header": {
+        "badge": "Fee-For-Service Model",
+        "title": "Frequently Asked Questions",
+        "subtitle": "At NPACC, we operate a fee-for-service model. Clients are charged a set fee for each visit and service received. Here are answers to common questions."
+    },
+    "questions": [
+        {
+            "question": "Why do I have to pay out of pocket for your services?",
+            "answer": "In Ontario, most healthcare services are funded through OHIP (Ontario Health Insurance Plan). Unfortunately, independent Nurse Practitioner (NP) clinics do not receive direct OHIP funding for patient visits. As a result, NPs operating in private practice must charge out-of-pocket fees for services, similar to other healthcare providers such as physiotherapists, chiropractors, and registered massage therapists."
+        },
+        {
+            "question": "What's included in the fee?",
+            "answer": "For each visit, the fee covers specific care and/or treatment provided at the visit. This could include things like a medical history, physical assessment, and treatment plans including medication prescriptions or other services."
+        },
+        {
+            "question": "What about publicly funded health care?",
+            "answer": "While we fully support the publicly funded health care system in Ontario, we recognize that there are situations where additional services or alternatives may be necessary. Our fee-for-service model allows us to provide these services in a way that complements the public system and meets your individual needs."
+        },
+        {
+            "question": "What is your payment process?",
+            "answer": "Payment for services is due at the time of your visit. We accept various payment methods including credit card, cash, VISA debit, or e-transfer."
+        },
+        {
+            "question": "Do my health benefits cover your services?",
+            "answer": "Your health benefits may cover some or all of the costs associated with care provided by a Nurse Practitioner. We can provide you with the necessary information and documentation to submit to your insurance company for reimbursement."
+        },
+        {
+            "question": "What if I have questions about your fees?",
+            "answer": "We strive to be transparent about our pricing. If you have any questions about the cost of a specific service, please feel free to ask. We want you to understand what you're paying for and ensure there are no surprises. Please reach out to <a href='mailto:info@npacc.ca'>info@npacc.ca</a> with any questions or concerns."
+        }
+    ],
+    "cta": {
+        "text": "Still have questions? We're here to help.",
+        "buttonText": "Contact Us →",
+        "buttonHref": "contact.html"
+    }
+}
