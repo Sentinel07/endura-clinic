@@ -1,160 +1,584 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Services - NPACC</title>
-    <meta name="description"
-        content="NPACC offers urgent care visits, mental health support, prescription renewals, follow-ups, and forms.">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/theme-modern.css" id="theme-stylesheet">
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services & Pricing - Endura Nurse Practitioner Clinic</title>
+  <meta name="description" content="Transparent pricing for all virtual care services at Endura Clinic.">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme-modern.css" id="theme-stylesheet">
+  <style>
+    /* ── Nav fix: push links to right ── */
+    .navbar .nav-inner { justify-content: space-between; }
+    .navbar .nav-links  { margin-left: auto; }
 
+    /* ── Section panel cards ── */
+    .section-panel {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.06);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border-top: 4px solid var(--primary);
+    }
+    .section-panel.green  { border-top-color: #22c55e; }
+    .section-panel.teal   { border-top-color: #0d9488; }
+    .section-panel.amber  { border-top-color: #f59e0b; }
+    .section-panel.red    { border-top-color: #ef4444; }
+    .section-panel.indigo { border-top-color: #6366f1; }
+
+    /* ── Page Hero ── */
+    .svc-hero {
+      background: linear-gradient(135deg, var(--primary) 0%, #1e3a8a 100%);
+      padding: 4rem 0 3rem;
+      text-align: center;
+      color: white;
+    }
+    .svc-hero h1 { font-size: 2.8rem; margin-bottom: .75rem; color: #fff; }
+    .svc-hero p  { opacity: .85; font-size: 1.1rem; max-width: 580px; margin: 0 auto; }
+
+    /* ── Section tab bar ── */
+    .section-tabs {
+      position: sticky;
+      top: 72px;
+      z-index: 900;
+      background: #fff;
+      border-bottom: 2px solid #e2e8f0;
+      box-shadow: 0 2px 8px rgba(0,0,0,.04);
+    }
+    .section-tabs-inner {
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    .section-tabs-inner::-webkit-scrollbar { display: none; }
+    .section-tabs-inner a {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: .45rem;
+      padding: .9rem 1.25rem;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -2px;
+      white-space: nowrap;
+      transition: color .2s, border-color .2s;
+    }
+    .section-tabs-inner a:hover { color: var(--primary); }
+    .section-tabs-inner a.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+    .tab-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #f1f5f9;
+      color: var(--text-muted);
+      font-size: .7rem;
+      font-weight: 800;
+      transition: background .2s, color .2s;
+      flex-shrink: 0;
+    }
+    .section-tabs-inner a.active .tab-num,
+    .section-tabs-inner a:hover  .tab-num {
+      background: var(--primary);
+      color: #fff;
+    }
+
+
+    /* ── Main layout ── */
+    .svc-body { background: #f8fafc; padding: 2.5rem 0 4rem; }
+
+    /* ── Section heading ── */
+    .svc-section { margin-bottom: 2rem; scroll-margin-top: 145px; }
+    .svc-section-title {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      font-size: 1.4rem;
+      color: var(--primary);
+      font-weight: 700;
+      padding: 1rem 0 .75rem;
+      border-bottom: 2px solid #e2e8f0;
+      margin-bottom: 1.25rem;
+    }
+    .svc-section-title .ico { font-size: 1.5rem; }
+
+    /* ── Service row card ── */
+    .svc-card {
+      background: #fff;
+      border-radius: 12px;
+      border: 1px solid #e8edf5;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: .75rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1.25rem;
+      transition: box-shadow .2s;
+    }
+    .svc-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.07); }
+    .svc-card-body { flex: 1; }
+    .svc-card-body h3 { font-size: 1rem; font-weight: 700; margin-bottom: .25rem; }
+    .svc-card-body p  { font-size: .9rem; color: var(--text-muted); margin: 0; line-height: 1.5; }
+    .svc-price {
+      flex-shrink: 0;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary);
+      white-space: nowrap;
+      padding-top: .1rem;
+    }
+
+    /* ── Tag chips ── */
+    .chip-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+    .chip {
+      font-size: .78rem;
+      font-weight: 600;
+      padding: .3rem .8rem;
+      border-radius: 50px;
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+    }
+
+    /* ── Pricing tiers ── */
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    @media (max-width: 640px) { .tier-grid { grid-template-columns: 1fr; } }
+    .tier {
+      background: #fff;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.25rem;
+      text-align: center;
+      position: relative;
+      transition: border-color .2s, transform .2s;
+    }
+    .tier:hover { border-color: var(--primary); transform: translateY(-3px); }
+    .tier.featured { border-color: var(--accent); }
+    .tier-badge {
+      position: absolute;
+      top: -10px; left: 50%; transform: translateX(-50%);
+      background: var(--accent); color: #fff;
+      font-size: .7rem; font-weight: 700;
+      padding: .2rem .75rem; border-radius: 50px;
+      white-space: nowrap;
+    }
+    .tier h4 { font-size: .9rem; color: var(--text-muted); margin-bottom: .5rem; }
+    .tier .price { font-size: 2rem; font-weight: 800; color: var(--primary); }
+    .tier .dur  { font-size: .8rem; color: var(--text-muted); margin-top: .25rem; }
+
+    /* ── Timeline for weight management ── */
+    .timeline { position: relative; padding-left: 2rem; margin: 1rem 0; }
+    .timeline::before {
+      content: '';
+      position: absolute; left: 9px; top: 0; bottom: 0;
+      width: 2px; background: #e2e8f0;
+    }
+    .tl-item { position: relative; margin-bottom: 1.25rem; }
+    .tl-dot {
+      position: absolute; left: -2rem; top: .2rem;
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--primary); color: #fff;
+      font-size: .7rem; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .tl-item h4 { font-size: 1rem; font-weight: 700; display: flex; justify-content: space-between; }
+    .tl-item p  { font-size: .88rem; color: var(--text-muted); margin-top: .25rem; }
+
+    /* ── Unified detail list (used inside all panels) ── */
+    .detail-list {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0;
+      display: grid;
+      gap: .5rem;
+    }
+    .detail-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: .75rem;
+      padding: .75rem 1rem;
+      background: #f8fafc;
+      border-radius: 8px;
+      font-size: .9rem;
+      border: 1px solid #f1f5f9;
+    }
+    .detail-list li .dl-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .72rem;
+      font-weight: 800;
+      margin-top: .05rem;
+    }
+    .dl-check .dl-icon { background: #dcfce7; color: #16a34a; }
+    .dl-cross .dl-icon { background: #fee2e2; color: #dc2626; }
+    .dl-step  .dl-icon { background: var(--primary); color: #fff; }
+    .detail-list li .dl-body { flex: 1; }
+    .detail-list li .dl-body strong { display: block; margin-bottom: .15rem; }
+    .detail-list li .dl-price {
+      flex-shrink: 0;
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 1rem;
+    }
+
+    /* ── Sub-heading inside panel ── */
+    .sub-label {
+      font-size: .75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      color: var(--text-muted);
+      margin: 1.25rem 0 .5rem;
+    }
+
+    .forms-table { width: 100%; border-collapse: separate; border-spacing: 0; }
+    .forms-table tr:hover td { background: #f8fafc; }
+    .forms-table td { padding: .85rem 1rem; border-bottom: 1px solid #f1f5f9; font-size: .92rem; }
+    .forms-table td:last-child { text-align: right; font-weight: 700; color: var(--primary); white-space: nowrap; }
+
+    /* ── Note box ── */
+    .note-box {
+      background: #f0fdf4;
+      border-left: 3px solid #22c55e;
+      padding: 1rem 1.25rem;
+      border-radius: 0 8px 8px 0;
+      font-size: .88rem; color: #166534;
+      margin-top: 1rem;
+    }
+    .warn-box {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .warn-box h3 { color: #b91c1c; font-size: 1rem; margin-bottom: 1rem; }
+    .warn-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+    .warn-list li { display: flex; gap: .75rem; font-size: .9rem; color: #7f1d1d; }
+    .warn-list li span { color: #dc2626; font-weight: 700; }
+
+    /* ── Visitors banner ── */
+    .visitors-card {
+      background: linear-gradient(135deg, var(--primary), #1e3a8a);
+      color: #fff;
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .visitors-card h3 { color: #fff; font-size: 1.3rem; margin-bottom: .5rem; }
+    .visitors-card p  { opacity: .9; font-size: .95rem; margin-bottom: 1rem; }
+
+    /* ── Book CTA ── */
+    .book-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      padding: .5rem 1.25rem;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 8px;
+      font-size: .82rem;
+      font-weight: 600;
+      margin-top: .75rem;
+      transition: background .2s;
+    }
+    .book-cta:hover { background: var(--primary-dark); color: #fff; }
+
+    @media (max-width: 640px) {
+      .svc-hero h1   { font-size: 2rem; }
+      .svc-card      { flex-direction: column; gap: .5rem; }
+      .svc-price     { font-size: 1.1rem; }
+      .svc-section-title { font-size: 1.2rem; }
+    }
+  </style>
+</head>
 <body>
 
-    <!-- Announcement Bar -->
-    <div class="announcement-bar">
-        <span>📢 Check out <a href="#">janeapp.com</a> for live booking availability</span>
-        <span class="social-links">
-            <a href="#" title="Facebook">📘</a>
-            <a href="#" title="Instagram">📷</a>
-        </span>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">ENP</div>
+        <span>Endura Clinic</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html" class="active">Services offered</a>
+        <a href="team.html">Meet the team</a>
+        <a href="contact.html">Contact us</a>
+      </div>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
+  </nav>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-inner">
-            <a href="index.html" class="nav-logo">
-                <div class="logo-icon">NP</div>
-                <span>NPACC</span>
-            </a>
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="about.html">About Us</a>
-                <a href="services.html">Our Services</a>
-                <a href="team.html">Meet the Team</a>
-                <a href="contact.html">Contact Us</a>
-                <a href="faq.html">FAQ</a>
+  <!-- Hero -->
+  <div class="svc-hero">
+    <div class="container">
+      <h1>Services &amp; Pricing</h1>
+      <p>Transparent, virtual care tailored to your needs — book from the comfort of home.</p>
+    </div>
+  </div>
+
+  <!-- Section Tab Bar -->
+  <div class="section-tabs" id="section-tabs">
+    <div class="section-tabs-inner">
+      <a href="#acute"  ><span class="tab-num">1</span> Acute Care</a>
+      <a href="#specific"><span class="tab-num">2</span> Specific</a>
+      <a href="#weight" ><span class="tab-num">3</span> Weight</a>
+      <a href="#rx"     ><span class="tab-num">4</span> Renewals</a>
+      <a href="#forms"  ><span class="tab-num">5</span> Forms</a>
+      <a href="#limits" ><span class="tab-num">6</span> Limitations</a>
+    </div>
+  </div>
+
+  <!-- Body -->
+  <div class="svc-body">
+    <div class="container">
+
+      <!-- ACUTE CARE -->
+      <div id="acute" class="svc-section fade-in">
+        <div class="section-panel green">
+        <div class="svc-section-title" style="border-bottom-color:#dcfce7;"><span class="ico">🩺</span> Acute Care Services</div>
+
+        <div class="svc-card">
+          <div class="svc-card-body">
+            <h3>Virtual Acute Visit</h3>
+            <p>Same-day assessment and treatment for non-life-threatening conditions.</p>
+            <div class="chip-row">
+              <span class="chip">🤧 Cold &amp; Flu</span>
+              <span class="chip">🫁 Respiratory</span>
+              <span class="chip">🌡️ Fever</span>
+              <span class="chip">👂 Ear Pain</span>
+              <span class="chip">🔴 Rash</span>
+              <span class="chip">🔥 GERD</span>
+              <span class="chip">🦟 Insect Bite</span>
+              <span class="chip">⚠️ Allergic Reaction</span>
+              <span class="chip">💧 Urinary Symptoms</span>
             </div>
-
-            <button class="hamburger" aria-label="Menu">
-                <span></span><span></span><span></span>
-            </button>
+            <a href="contact.html" class="book-cta">Book Now →</a>
+          </div>
+          <div class="svc-price">$55</div>
         </div>
-    </nav>
 
-    <!-- Page Banner -->
-    <section class="page-banner">
-        <div class="container">
-            <h1>Our Services</h1>
-            <p>Comprehensive acute care services with transparent pricing</p>
+        <div class="note-box">
+          🏠 <strong>Home Visits available</strong> within London, ON for an additional charge.
+          <a href="contact.html" style="color:#166534; text-decoration: underline;">Contact us</a> for details.
         </div>
-    </section>
+        </div><!-- end panel -->
+      </div>
 
-    <!-- Services -->
-    <section id="services-offered" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-badge">What We Offer</span>
-                <h2>Services & Pricing</h2>
-                <p>All services are fee-for-service. Payment is due at the time of your visit.</p>
-            </div>
-            <div class="services-grid">
-                <!-- Content injected by content-loader.js -->
-                <div class="loading-spinner">Loading expert services...</div>
-            </div>
+      <!-- SPECIFIC CONDITIONS -->
+      <div id="specific" class="svc-section fade-in">
+        <div class="section-panel teal">
+        <div class="svc-section-title" style="border-bottom-color:#ccfbf1;"><span class="ico">✨</span> Specific Conditions</div>
+
+        <div class="svc-card">
+          <div class="svc-card-body">
+            <h3>Acne</h3>
+            <p>Consultation and personalised treatment plan for acne management.</p>
+            <a href="contact.html" class="book-cta">Book Now →</a>
+          </div>
+          <div class="svc-price">$55</div>
         </div>
-    </section>
 
-    <!-- What We Don't Offer -->
-    <section id="services-not-offered" class="section section-alt">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2>Our Clinical Limits</h2>
-                <p>Understanding our scope helps you find the right care.</p>
-            </div>
-            <div class="services-grid">
-                <!-- Content injected by content-loader.js -->
-            </div>
+        <div class="svc-card">
+          <div class="svc-card-body">
+            <h3>Oral Contraception / Birth Control</h3>
+            <p>Consultation and prescription for oral contraception.</p>
+            <a href="contact.html" class="book-cta">Book Now →</a>
+          </div>
+          <div class="svc-price">$55</div>
         </div>
-    </section>
+        </div><!-- end panel -->
+      </div>
 
-    <!-- What We Don't Offer -->
-    <section class="section section-alt">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2>What We Don't Offer</h2>
-                <p>Understanding our scope helps you find the right care.</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card fade-in" style="border-left: 4px solid var(--primary);">
-                    <h3>❌ Emergency Care</h3>
-                    <p>For life-threatening emergencies, please call 911 or visit your nearest Emergency Department
-                        immediately.</p>
-                </div>
-                <div class="service-card fade-in" style="border-left: 4px solid var(--primary);">
-                    <h3>❌ Primary / Family Care</h3>
-                    <p>We do not provide ongoing primary care or act as a substitute for a family physician. We focus on
-                        acute, urgent needs.</p>
-                </div>
-                <div class="service-card fade-in" style="border-left: 4px solid var(--primary);">
-                    <h3>❌ Specialist Referrals</h3>
-                    <p>We are unable to provide direct referrals to specialists. Please consult your family physician
-                        for specialist referrals.</p>
-                </div>
-            </div>
+      <!-- WEIGHT MANAGEMENT -->
+      <div id="weight" class="svc-section fade-in">
+        <div class="section-panel amber">
+        <div class="svc-section-title" style="border-bottom-color:#fef3c7;"><span class="ico">⚖️</span> Medical Weight Management</div>
+        <p style="font-size:.9rem; color:var(--text-muted); margin-bottom:1rem;">Guided by the recommendations of <strong>Obesity Canada</strong>.</p>
+
+        <ul class="detail-list">
+          <li class="dl-step">
+            <div class="dl-icon">1</div>
+            <div class="dl-body"><strong>1st Visit — Comprehensive Assessment</strong>In-depth health history review, goal setting, and clinical evaluation.</div>
+            <div class="dl-price">$80</div>
+          </li>
+          <li class="dl-step">
+            <div class="dl-icon">2</div>
+            <div class="dl-body"><strong>2nd Visit — Treatment &amp; Support</strong>Personalized treatment plan, patient education, and referral coordination.</div>
+            <div class="dl-price">&nbsp;</div>
+          </li>
+          <li class="dl-step" style="--dl-step-bg:#e2e8f0;">
+            <div class="dl-icon" style="background:#e2e8f0; color:var(--text);">+</div>
+            <div class="dl-body"><strong>Follow Up</strong>To review test results or ongoing communication if required.</div>
+            <div class="dl-price">$45</div>
+          </li>
+          <li class="dl-step">
+            <div class="dl-icon" style="background:#e2e8f0; color:var(--text);">&#x2192;</div>
+            <div class="dl-body"><strong>Specialist Referral</strong>Arranged when clinically warranted based on assessment findings.</div>
+            <div class="dl-price">$45</div>
+          </li>
+        </ul>
+        <a href="contact.html" class="book-cta" style="margin-top:1.25rem; display:inline-flex;">Book Now →</a>
+        </div><!-- end panel -->
+      </div>
+      <div id="rx" class="svc-section fade-in">
+        <div class="section-panel indigo">
+        <div class="svc-section-title" style="border-bottom-color:#e0e7ff;"><span class="ico">💊</span> Prescription Renewals <small style="font-size:.75rem; color:var(--text-muted); font-weight:400; margin-left:.5rem;">Non-OHIP funded</small></div>
+        <p style="font-size:.9rem; color:var(--text-muted); margin-bottom:1rem;">Short-term renewal of an existing prescription only — not for new or adjusted medications.</p>
+
+        <div class="tier-grid">
+          <div class="tier">
+            <h4>1–2 Medications</h4>
+            <div class="price">$40</div>
+            <div class="dur">15 min visit</div>
+          </div>
+          <div class="tier featured">
+            <div class="tier-badge">Most Common</div>
+            <h4>3–4 Medications</h4>
+            <div class="price">$50</div>
+            <div class="dur">30 min visit</div>
+          </div>
+          <div class="tier">
+            <h4>5+ Medications</h4>
+            <div class="price">$70</div>
+            <div class="dur">35 min visit</div>
+          </div>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <div class="logo-text">NPACC</div>
-                    <p>Nurse Practitioner Acute Care Clinic — providing fast, effective acute care with same-day booked
-                        appointments in St. Thomas, Ontario.</p>
-                </div>
-                <div>
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="services.html">Our Services</a></li>
-                        <li><a href="team.html">Meet the Team</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="contact.html">Contact Us</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="mailto:info@npacc.ca">info@npacc.ca</a></li>
-                        <li>226-773-5800</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Address</h4>
-                    <p>1-496 Talbot St.<br>Inside Cura Clinic<br>St. Thomas, ON<br>N5P 1C2</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>© 2025 Nurse Practitioner Acute Care Clinic (NPACC) — All Rights Reserved</p>
-                <div class="footer-policies">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms & Conditions</a>
-                    <a href="#">Social Media Policy</a>
-                </div>
-                <div class="theme-switcher">
-                    <select id="theme-select" aria-label="Switch theme"></select>
-                </div>
-            </div>
+        <p class="sub-label">Conditions addressed</p>
+        <ul class="detail-list">
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Chronic conditions requiring a temporary refill</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Mental health medications to prevent lapse in treatment</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Other time-sensitive medication renewals</div></li>
+        </ul>
+        <div class="note-box" style="margin-top:1rem;">This visit is <strong>not</strong> for new prescriptions, medication adjustments, or comprehensive evaluations.</div>
+        <a href="contact.html" class="book-cta" style="margin-top:1.25rem; display:inline-flex;">Book Now →</a>
+        </div><!-- end panel -->
+      </div>
+      <div id="forms" class="svc-section fade-in">
+        <div class="section-panel">
+        <div class="svc-section-title" style="border-bottom-color:#dbeafe;"><span class="ico">📄</span> Medical Forms</div>
+        <p style="font-size:.9rem; color:var(--text-muted); margin-bottom:.5rem;">Assistance with time-sensitive notes, forms and paperwork.</p>
+
+        <ul class="detail-list">
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Sick notes — work, school, daycare</div><div class="dl-price">$30</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Insurer notes (massage, orthotics, physiotherapy)</div><div class="dl-price">$30</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Medication administration form</div><div class="dl-price">$30</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Sickness benefits form for unemployment insurance</div><div class="dl-price">$40</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">Compassionate / Family Caregiver Benefits for EI</div><div class="dl-price">$40</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body">School / College / University Medical Certificate</div><div class="dl-price">$40</div></li>
+          <li class="dl-check"><div class="dl-icon">✓</div><div class="dl-body" style="color:var(--text-muted);">Other paperwork</div><div class="dl-price" style="color:var(--text-muted); font-weight:500; font-size:.85rem;">Discretionary</div></li>
+        </ul>
+        <div class="note-box" style="margin-top:1rem;">This appointment is <strong>not</strong> for medical consultations or evaluations. A separate appointment will be needed if further evaluation is required.</div>
+        <a href="contact.html" class="book-cta" style="margin-top:1.25rem; display:inline-flex;">Book Now →</a>
+        </div><!-- end panel -->
+      </div>
+
+      <!-- VISITORS -->
+      <div class="visitors-card fade-in">
+        <div style="font-size:2rem; margin-bottom:.5rem;">🍁</div>
+        <h3>Visitors to Canada</h3>
+        <p>Please contact us to inquire about services available to you during your visit and their corresponding prices.</p>
+        <a href="contact.html" class="btn" style="background:#fff; color:var(--primary); padding:.6rem 1.5rem;">Contact Us</a>
+      </div>
+
+      <!-- LIMITATIONS -->
+      <div id="limits" class="svc-section fade-in">
+        <div class="section-panel red">
+        <div class="svc-section-title" style="color:#b91c1c; border-bottom-color:#fecaca;"><span class="ico">⚠️</span> Services We Cannot Provide</div>
+        <p style="font-size:.88rem; color:var(--text-muted); margin-bottom:.75rem;">The following require emergent care or an ongoing therapeutic relationship:</p>
+        <ul class="detail-list">
+          <li class="dl-cross"><div class="dl-icon">✕</div><div class="dl-body"><strong>Emergency Care:</strong> Call 911 or go to the ER for acute breathing difficulty, chest pain, or signs of stroke.</div></li>
+          <li class="dl-cross"><div class="dl-icon">✕</div><div class="dl-body"><strong>Chronic Disease Management:</strong> Ongoing care for High Blood Pressure, Diabetes, etc.</div></li>
+          <li class="dl-cross"><div class="dl-icon">✕</div><div class="dl-body"><strong>Controlled Substances:</strong> Renewal of opioids, ADHD medications/stimulants, or benzodiazepines.</div></li>
+          <li class="dl-cross"><div class="dl-icon">✕</div><div class="dl-body"><strong>Immunizations:</strong> Vaccination services are not offered at this time.</div></li>
+        </ul>
+        </div><!-- end panel -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-text">Endura Clinic</div>
+          <p>A private fee-for-service clinic providing virtual perimenopausal, menopausal and post menopausal care by Nurse Practitioners.</p>
         </div>
-    </footer>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services offered</a></li>
+            <li><a href="team.html">Meet the team</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="mailto:info@enduraclinic.ca">info@enduraclinic.ca</a></li>
+          </ul>
+        </div>
+        <div></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Endura Nurse Practitioner Clinic — All Rights Reserved</p>
+        <div class="footer-policies">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-    <script src="js/main.js"></script>
-    <script src="js/content-loader.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('.svc-section[id]');
+      const tabs = document.querySelectorAll('.section-tabs-inner a[href^="#"]');
+
+      const activate = () => {
+        let cur = '';
+        sections.forEach(s => { if (scrollY >= s.offsetTop - 160) cur = s.id; });
+        tabs.forEach(t => {
+          const active = t.getAttribute('href') === `#${cur}`;
+          t.classList.toggle('active', active);
+          if (active) t.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        });
+      };
+      window.addEventListener('scroll', activate, { passive: true });
+      activate();
+    });
+  </script>
 </body>
-
 </html>

@@ -67,6 +67,9 @@ const ContentLoader = {
   /* ---------- Shared Components ---------- */
 
   async renderNav() {
+    const path = window.location.pathname.split('/').pop() || 'index.html';
+    if (path === 'index.html' || path === '' || path === '/') return;
+
     const site = await this.load('site.json');
     if (!site) return;
 
@@ -266,58 +269,9 @@ const ContentLoader = {
   /* ---------- Home Page ---------- */
 
   async renderHome() {
-    const data = await this.load('home.json');
-    if (!data) return;
-
-    const sData = await this.load('services.json'); // Also get services for prep info
-
-    // Hero
-    const heroSection = document.querySelector('.hero');
-    const heroContent = document.querySelector('.hero-content');
-    if (heroSection && data.hero) {
-      if (heroContent) {
-        heroContent.querySelector('h1').textContent = data.hero.title;
-        heroContent.querySelector('p').textContent = data.hero.subtitle;
-      }
-      if (data.hero.backgroundImage) {
-        heroSection.style.backgroundImage = `var(--hero-overlay), url(${data.hero.backgroundImage})`;
-        heroSection.style.backgroundSize = 'cover';
-        heroSection.style.backgroundPosition = 'center';
-      }
-    }
-
-    // Services
-    const grid = document.querySelector('.services-grid');
-    if (grid && data.services) {
-      grid.innerHTML = data.services.items.map(s => {
-        // Find matching prep from services.json
-        const fullService = sData?.services?.find(fs => fs.title === s.title);
-        const prep = fullService?.prep;
-
-        return `
-          <div class="service-card fade-in">
-            <div class="card-icon icon-${s.icon}">${this.getIcon(s.icon, s.icon)}</div>
-            <h3>${s.title}</h3>
-            <p>${s.description}</p>
-            <div class="card-meta">
-              <span class="price">${s.price}</span>
-              <span class="duration">${s.duration}</span>
-            </div>
-
-            ${prep ? `
-              <div class="service-prep">
-                <h4>Patient Preparation</h4>
-                <ul>
-                  ${prep.map(item => `<li>${item}</li>`).join('')}
-                </ul>
-              </div>
-            ` : ''}
-
-            <a href="${s.ctaHref}" class="btn btn-accent btn-sm" style="margin-top: 15px;">${s.ctaText}</a>
-          </div>
-        `;
-      }).join('');
-    }
+    // index.html uses static Endura Clinic markup; do not overwrite
+    return;
+  },
 
     // Mission
     const mission = document.querySelector('.mission-section .container');

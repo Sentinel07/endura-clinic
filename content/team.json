@@ -1,32 +1,40 @@
 {
     "banner": {
-        "title": "The Nexus Team",
-        "subtitle": "Experienced clinicians dedicated to your health optimization."
+        "title": "Meet the Team",
+        "subtitle": "Dedicated Nurse Practitioners committed to your care"
     },
     "members": [
         {
-            "name": "Dr. Elena Vance",
-            "role": "Lead Nurse Practitioner",
-            "bio": "Dr. Vance specializes in metabolic health and acute care. With over 15 years of experience in emergency medicine, she leads the clinical vision at Nexus Health.",
-            "photo": "assets/nurse-1.png",
+            "name": "Kiran Patel, MN, NP-PHC",
+            "role": "Nurse Practitioner",
+            "quote": "Empowering patients through collaborative, evidence-based care at every stage of their health journey.",
+            "bio": "Kiran completed her Master of Nursing and Primary Health Care Nurse Practitioner education at Western University. Bringing diverse clinical expertise across acute and public healthcare, she is deeply committed to preventative medicine and women’s hormonal wellness.",
+            "specialties": [
+                "Women’s Health",
+                "Perimenopause & Menopause",
+                "Preventative Care",
+                "Chronic Disease Management"
+            ],
+            "interests": "Mother of two and outdoor enthusiast who loves exploring trails and spending quality downtime with family.",
+            "photo": "assets/images/team/kiran.jpg",
             "iconName": "stethoscope",
             "photoIcon": "👩‍⚕️"
         },
         {
-            "name": "Marcus Thorne",
-            "role": "Operations & Clinical RN",
-            "bio": "Marcus ensures every patient journey at Nexus is seamless. He manages clinic operations and specializes in patient recovery protocols with a focus on efficiency.",
-            "photo": "assets/nurse-2.png",
-            "iconName": "users",
-            "photoIcon": "👨‍⚕️"
-        },
-        {
-            "name": "Sarah Jenkins",
-            "role": "Mental Health Specialist",
-            "bio": "Sarah provides acute support for stress and cognitive performance. She integrates behavioral science with clinical care to support mental resilience and clarity.",
-            "photo": "assets/nurse-3.png",
-            "iconName": "brain",
-            "photoIcon": "🧠"
+            "name": "Seenu Koshy, NP-PHC",
+            "role": "Nurse Practitioner",
+            "quote": "Delivering compassionate, culturally sensitive care with over two decades of global clinical expertise.",
+            "bio": "A graduate of the Primary Health Care Nurse Practitioner Program at Western University with 25+ years in healthcare, Seenu has supported patients across medical clinics, Indigenous communities, and virtual care, focusing on holistic and ongoing wellness.",
+            "specialties": [
+                "Menopause Management",
+                "Mental Wellness",
+                "Geriatrics & Complex Care",
+                "Health Promotion & Prevention"
+            ],
+            "interests": "Passionate home cook, devoted mother and dog lover, actively engaged in community and cultural activities.",
+            "photo": "assets/images/team/placeholder-nurse.svg",
+            "iconName": "stethoscope",
+            "photoIcon": "👩‍⚕️"
         }
     ]
 }

@@ -1,17 +1,16 @@
 {
   "site": {
-    "name": "Nexus Health",
-    "fullName": "Nexus Health Nurse Practitioner Clinic",
-    "logoInitials": "NH",
-    "tagline": "Modern healthcare solutions for a faster recovery in London, Ontario",
-    "description": "Nexus Health combines advanced clinical expertise with a patient-first approach to provide efficient, high-quality acute care.",
-    "copyright": "© 2026 Nexus Health NP Clinic — All Rights Reserved"
+    "name": "Endura Clinic",
+    "fullName": "Endura Nurse Practitioner Clinic",
+    "logoInitials": "ENP",
+    "tagline": "A private fee-for-service clinic providing virtual perimenopausal, menopausal and post menopausal care",
+    "description": "Endura Nurse Practitioner Clinic provides virtual perimenopausal, menopausal and post menopausal care, acute care, and non-OHIP funded healthcare services.",
+    "copyright": "© 2026 Endura Nurse Practitioner Clinic — All Rights Reserved"
   },
   "announcement": {
-    "text": "Join our virtual waitlist at",
-    "bookingLinkText": "nexus-booking.ca",
-    "bookingUrl": "#",
-    "marquee": "Free Healthcare Clinic Camp — Next Friday, March 6th. All acute care services at 50% discount. Limited initial consultation seats remaining. Book your assessment today.",
+    "text": "Virtual same day acute care services & Non-OHIP funded services available",
+    "bookingLinkText": "Book Now",
+    "bookingUrl": "contact.html",
     "socialLinks": [
       {
         "platform": "Facebook",
@@ -25,35 +24,26 @@
       }
     ],
     "liveStatus": {
-      "enabled": true,
-      "waitTime": "12 mins",
-      "label": "Current Wait",
-      "pulse": true
+      "enabled": false
     },
     "whatsapp": {
-      "enabled": true,
-      "number": "15195550123",
-      "message": "Hello Nexus Health, I have a clinical inquiry."
+      "enabled": false
     }
   },
   "contact": {
-    "email": "care@nexushealth.ca",
-    "phone": "519-555-0123",
-    "fax": "519-555-0124",
+    "email": "info@enduraclinic.ca",
+    "phone": "",
+    "fax": "",
     "openingHours": "Mo-Fr 08:00-17:00",
-    "geo": {
-      "latitude": "42.9849",
-      "longitude": "-81.2453"
-    },
     "address": {
-      "line1": "200-88 Richmond St.",
-      "line2": "Nexus Professional Center",
-      "city": "London",
+      "line1": "",
+      "line2": "",
+      "city": "",
       "province": "ON",
-      "postal": "N6A 3K8"
+      "postal": ""
     },
     "seo": {
-      "keywords": "Nurse Practitioner London Ontario, acute care, clinic, health optimization, recovery protocols, healthcare London, private clinic",
+      "keywords": "Nurse Practitioner, menopause, perimenopause, virtual clinic, acute care, women health",
       "googleVerification": "placeholder-code"
     }
   },
@@ -67,24 +57,16 @@
       "href": "about.html"
     },
     {
-      "label": "Our Services",
+      "label": "Services offered",
       "href": "services.html"
     },
     {
-      "label": "Meet the Team",
+      "label": "Meet the team",
       "href": "team.html"
     },
     {
-      "label": "Contact Us",
+      "label": "Contact us",
       "href": "contact.html"
-    },
-    {
-      "label": "Triage Assistant",
-      "href": "triage.html"
-    },
-    {
-      "label": "FAQ",
-      "href": "faq.html"
     }
   ],
   "footerPolicies": [
@@ -94,10 +76,6 @@
     },
     {
       "label": "Terms & Conditions",
-      "href": "#"
-    },
-    {
-      "label": "Social Media Policy",
       "href": "#"
     }
   ]

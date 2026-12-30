@@ -1,49 +1,4 @@
-/* ===== Theme Switcher ===== */
-const THEMES = [
-  { id: 'modern',  file: 'css/theme-modern.css',  label: '🔵 Modern Minimal' },
-  { id: 'dark',    file: 'css/theme-dark.css',     label: '🌑 Bold & Dark' },
-  { id: 'earth',   file: 'css/theme-earth.css',    label: '🍂 Warm Earthy' },
-  { id: 'ocean',   file: 'css/theme-ocean.css',    label: '🌊 Ocean Breeze' },
-  { id: 'royal',   file: 'css/theme-royal.css',    label: '👑 Royal Elegance' },
-];
-
-function getThemeLink() {
-  return document.getElementById('theme-stylesheet');
-}
-
-function setTheme(themeId) {
-  const theme = THEMES.find(t => t.id === themeId) || THEMES[0];
-  const link = getThemeLink();
-  if (link) {
-    link.href = theme.file;
-  }
-  localStorage.setItem('portfolio-theme', theme.id);
-  // Update dropdown if present
-  const select = document.getElementById('theme-select');
-  if (select) select.value = theme.id;
-}
-
-function initThemeSwitcher() {
-  const select = document.getElementById('theme-select');
-  if (!select) return;
-
-  // Populate options
-  select.innerHTML = '';
-  THEMES.forEach(t => {
-    const opt = document.createElement('option');
-    opt.value = t.id;
-    opt.textContent = t.label;
-    select.appendChild(opt);
-  });
-
-  // Load saved theme
-  const saved = localStorage.getItem('portfolio-theme') || 'modern';
-  setTheme(saved);
-
-  select.addEventListener('change', (e) => {
-    setTheme(e.target.value);
-  });
-}
+/* ===== Theme logic removed. Using base default theme. ===== */
 
 /* ===== Mobile Navigation ===== */
 function initMobileNav() {
@@ -63,10 +18,12 @@ function initMobileNav() {
   const header = document.createElement('div');
   header.className = 'mobile-nav-header';
   const logoEl = document.querySelector('.nav-logo');
+  const logoIcon = logoEl?.querySelector('.logo-icon')?.textContent || 'ENP';
+  const logoText = logoEl?.querySelector('span')?.textContent || 'Endura Clinic';
   header.innerHTML = `
     <div class="mobile-logo">
-      <div class="mobile-logo-icon">NP</div>
-      <span>${logoEl ? logoEl.querySelector('span')?.textContent || 'NPACC' : 'NPACC'}</span>
+      <div class="mobile-logo-icon">${logoIcon}</div>
+      <span>${logoText}</span>
     </div>
     <button class="mobile-nav-close" aria-label="Close menu">✕</button>
   `;
@@ -84,32 +41,9 @@ function initMobileNav() {
   });
   overlay.appendChild(mobileLinks);
 
-  // Theme switcher
-  const themeSection = document.createElement('div');
-  themeSection.className = 'mobile-nav-theme';
-  const mobileSelect = document.createElement('select');
-  mobileSelect.id = 'mobile-theme-select';
-  THEMES.forEach(t => {
-    const opt = document.createElement('option');
-    opt.value = t.id;
-    opt.textContent = t.label;
-    mobileSelect.appendChild(opt);
-  });
-  const saved = localStorage.getItem('portfolio-theme') || 'modern';
-  mobileSelect.value = saved;
-  themeSection.innerHTML = '<label>Switch Theme</label>';
-  themeSection.appendChild(mobileSelect);
-  overlay.appendChild(themeSection);
-
   document.body.appendChild(overlay);
 
-  // Sync mobile theme select with main theme select
-  mobileSelect.addEventListener('change', (e) => {
-    setTheme(e.target.value);
-    mobileSelect.value = e.target.value;
-    const mainSelect = document.getElementById('theme-select');
-    if (mainSelect) mainSelect.value = e.target.value;
-  });
+  // Theme switcher removed
 
   // Open / close helpers
   function openMenu() {
@@ -215,7 +149,6 @@ function initContactForm() {
 
 /* ===== Init ===== */
 document.addEventListener('DOMContentLoaded', () => {
-  initThemeSwitcher();
   initMobileNav();
   initFAQ();
   initScrollAnimations();
